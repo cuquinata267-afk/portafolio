@@ -1,0 +1,179 @@
+/* ====== GLOBAL ====== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #F8F8FF;
+  margin: 0;
+  padding: 0;
+  color: #2D2D2D;
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  background-color: #FFFFFF;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #7F669D;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-list li a {
+  text-decoration: none;
+  color: #2D2D2D;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-list li a:hover {
+  color: #7F669D;
+}
+
+/* ====== HERO ====== */
+.perfil-hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #E5CFF7, #FFFFFF);
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.foto-perfil {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 5px solid #BFA2DB;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+}
+
+.titulo-principal {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.titulo-principal span {
+  color: #7F669D;
+}
+
+.subtitulo {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.boton-primario {
+  padding: 10px 25px;
+  background-color: #7F669D;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.boton-primario:hover {
+  background-color: #BFA2DB;
+  transform: scale(1.05);
+}
+
+/* ====== SECCIONES ====== */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 1.8rem;
+  color: #7F669D;
+  margin-bottom: 25px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* ====== FORMULARIO ====== */
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.formulario-contacto button {
+  background-color: #7F669D;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.formulario-contacto button:hover {
+  background-color: #BFA2DB;
+}
+
+/* ====== FOOTER ====== */
+.footer {
+  background-color: #F8F8FF;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+/* ====== ANIMACIONES ====== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeIn 0.8s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
